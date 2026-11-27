@@ -1,0 +1,225 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2457a7;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* Navigation - Flexbox */
+nav {
+    background-color: #173d78;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Main Layout - CSS Grid */
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Content Sections */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #2457a7;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+/* Welcome Section */
+.welcome {
+    background-color: #e2edff;
+    border-left: 5px solid #2457a7;
+}
+
+/* Course Cards - Flexbox */
+.course-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.course-card {
+    flex: 1 1 200px;
+    background-color: #f4f7fb;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.course-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.course-card figcaption {
+    font-weight: bold;
+    color: #2457a7;
+    margin-top: 8px;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Video and Audio */
+video {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Sidebar */
+aside {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+aside h2 {
+    color: #2457a7;
+    font-size: 20px;
+    margin-bottom: 12px;
+    margin-top: 15px;
+}
+
+aside h2:first-child {
+    margin-top: 0;
+}
+
+aside a {
+    color: #2457a7;
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #173d78;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+/* Tablet Responsive Design */
+@media screen and (max-width: 768px) {
+
+    main {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .course-container {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section, aside {
+        padding: 15px;
+    }
+
+    .course-container {
+        flex-direction: column;
+    }
+
+    .course-card {
+        width: 100%;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
